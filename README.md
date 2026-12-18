@@ -6,6 +6,8 @@ Look up an EVM chain by its decimal ID, JSON-RPC hex ID, CAIP-2 identifier or sl
 
 ## Use with an AI assistant
 
+[Check a chain ID with your assistant](https://promptbrowse.com/p/zwCw4VCg) (no install). Enter the intended network and a public chain ID, then copy the prompt or choose **Open in ChatGPT**. Do not paste credentials or an RPC URL.
+
 [Review the Chainfold network check skill](skills/chainfold-network-check/SKILL.md).
 The instructions are plain text. They work with a downloaded network list or the public table and require neither a wallet nor a live RPC call.
 
