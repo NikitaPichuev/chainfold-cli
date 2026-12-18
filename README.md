@@ -4,6 +4,23 @@ Look up an EVM chain by its decimal ID, JSON-RPC hex ID, CAIP-2 identifier or sl
 
 [Network index](https://chainfold-index.vercel.app/) | [Field guide](https://chainfold-index.vercel.app/data/) | [JSON](https://chainfold-index.vercel.app/networks.json) | [CSV](https://chainfold-index.vercel.app/networks.csv)
 
+## Use with an AI assistant
+
+[Review the Chainfold network check skill](skills/chainfold-network-check/SKILL.md).
+The instructions are plain text. They work with a downloaded network list or the public table and require neither a wallet nor a live RPC call.
+
+> I expected Base Sepolia. The JSON-RPC response is `{"id":84532,"result":"0x2105"}`. Which field identifies the chain? Compare it with the intended environment and cite the source.
+
+The answer should flag Base mainnet. The response's `id` identifies the request, not the network.
+
+Optional installation for compatible agents:
+
+```sh
+npx skills add NikitaPichuev/chainfold-cli --skill chainfold-network-check
+```
+
+Only the linked SKILL.md is licensed under MIT. This does not license the CLI, website or data.
+
 ## Try it with Node.js 22+
 
 ```sh
