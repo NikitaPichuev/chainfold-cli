@@ -4,6 +4,18 @@ Look up an EVM chain by its decimal ID, JSON-RPC hex ID, CAIP-2 identifier or sl
 
 [Network index](https://chainfold-index.vercel.app/) | [Field guide](https://chainfold-index.vercel.app/data/) | [JSON](https://chainfold-index.vercel.app/networks.json) | [CSV](https://chainfold-index.vercel.app/networks.csv)
 
+## Test a release in your agent
+
+[Connect Claude Code, Cursor, Codex or ChatGPT](https://chainfold-index.vercel.app/from-chainfold-cli/#install) · [Scheduling tools](https://hourloom-planner.vercel.app/from-chainfold-cli/) · [Health checks](https://github.com/NikitaPichuev/chainfold-cli/actions/workflows/services.yml)
+
+The shared read-only MCP server checks two independent constraints. No wallet access, signing or calendar changes. Install once for both sites. Use public identifiers only.
+
+> Call release for Base Sepolia with observed chain ID 0x2105, London and Los Angeles, 19 March 2027 UTC, 90 minutes. Then repeat with 0x14a34. What still blocks the release?
+
+Expected: the first result flags Base (8453) instead of Base Sepolia (84532) **and** a 30-minute shortfall. After correcting the ID, the shared window is still only 16:00-17:00 UTC. Reducing the duration to 60 minutes makes both checks pass.
+
+Run the same service checks without an AI account: `node check-services.mjs` (Node.js 22+). This contacts the two public sites with fixed test inputs.
+
 ## Use with an AI assistant
 
 [Check a chain ID with your assistant](https://promptbrowse.com/p/zwCw4VCg) (no install). Enter the intended network and a public chain ID, then copy the prompt or choose **Open in ChatGPT**. Do not paste credentials or an RPC URL.
@@ -41,6 +53,6 @@ If you already downloaded the JSON, supply it as the second argument. This makes
 node chainfold.mjs 8453 networks.json
 ```
 
-Otherwise a lookup fetches the public index once. Your search term stays local. The CLI checks ID consistency, never connects to an RPC, and never signs anything. An unknown ID is not proof that a network does not exist: the index covers 16 networks. Public endpoints are listed, not monitored.
+Otherwise a lookup fetches the public index once. Your search term stays local. The CLI checks ID consistency, never connects to an RPC, and never signs anything. An unknown ID is not proof that a network does not exist: the index covers 115 networks. Public endpoints are listed, not monitored.
 
 For ID syntax see [CAIP-3](https://standards.chainagnostic.org/CAIPs/caip-3). For provenance, follow the source field on each record.
