@@ -2,11 +2,11 @@
 
 Look up an EVM chain by its decimal ID, JSON-RPC hex ID, CAIP-2 identifier or slug. The result is one JSON record with network type, gas token, endpoint, explorer and a source link. No packages, wallet or API key.
 
-[Network index](https://chainfold-index.vercel.app/) | [Field guide](https://chainfold-index.vercel.app/data/) | [JSON](https://chainfold-index.vercel.app/networks.json) | [CSV](https://chainfold-index.vercel.app/networks.csv)
+[Network index](https://chainfold.top/) | [Field guide](https://chainfold.top/data/) | [JSON](https://chainfold.top/networks.json) | [CSV](https://chainfold.top/networks.csv)
 
 ## Test a release in your agent
 
-[Connect Claude Code, Cursor, Codex or ChatGPT](https://chainfold-index.vercel.app/from-chainfold-cli/#install) · [Scheduling tools](https://hourloom-planner.vercel.app/from-chainfold-cli/) · [Health checks](https://github.com/NikitaPichuev/chainfold-cli/actions/workflows/services.yml)
+[Connect Claude Code, Cursor, Codex or ChatGPT](https://chainfold.top/from-chainfold-cli/#install) · [Scheduling tools](https://hourloom.top/from-chainfold-cli/) · [Health checks](https://github.com/NikitaPichuev/chainfold-cli/actions/workflows/services.yml)
 
 The shared read-only MCP server checks two independent constraints. No wallet access, signing or calendar changes. Install once for both sites. Use public identifiers only.
 
@@ -43,7 +43,7 @@ node chainfold.mjs eip155:84532
 node chainfold.mjs doma
 ```
 
-For example, [Base](https://chainfold-index.vercel.app/base/) is 8453, 0x2105 or eip155:8453. [Base Sepolia](https://chainfold-index.vercel.app/base-sepolia/) is 84532, not 8453. Check the environment before reusing a network configuration.
+For example, [Base](https://chainfold.top/base/) is 8453, 0x2105 or eip155:8453. [Base Sepolia](https://chainfold.top/base-sepolia/) is 84532, not 8453. Check the environment before reusing a network configuration.
 
 ## Local use
 

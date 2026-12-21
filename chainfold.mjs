@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 import {readFile} from 'node:fs/promises';
 
-const origin = 'https://chainfold-index.vercel.app';
+const origin = 'https://chainfold.top';
 const [query, file, ...extra] = process.argv.slice(2);
 if (!query || extra.length || query === '--help') {
   console.log('Usage: node chainfold.mjs <slug|decimal|hex|eip155:id> [networks.json]');

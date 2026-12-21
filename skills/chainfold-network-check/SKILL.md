@@ -19,7 +19,7 @@ claiming a match. If the target is ambiguous, ask which chain and environment.
    Flag malformed or noncanonical values separately from numeric equality.
    Reject partial parses and unrelated namespaces. Use exact integer math;
    ask for the original string if a number may already be rounded.
-3. For a lookup, use the [Chainfold network table](https://chainfold-index.vercel.app/networks.json)
+3. For a lookup, use the [Chainfold network table](https://chainfold.top/networks.json)
    or its local copy. Match id exactly and check hex, caip2, environment and
    family. Compare the intended network's row separately. Reuse the same
    table for a batch. It covers 16 networks; absence means unlisted, not

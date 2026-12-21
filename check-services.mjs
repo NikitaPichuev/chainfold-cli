@@ -1,7 +1,7 @@
 // Node 22+, no credentials. Check both endpoints even when one fails.
 import assert from 'node:assert/strict';
 
-const hosts=['chainfold-index.vercel.app','hourloom-planner.vercel.app'];
+const hosts=['chainfold.top','hourloom.top'];
 const expected=['cities','identify','meeting','network','networks','plan','release'];
 const release={target:'base-sepolia',observed:'0x2105',cities:'london,los-angeles',date:'2027-03-19',minutes:90};
 async function check(host){
