@@ -10,9 +10,9 @@ Look up an EVM chain by its decimal ID, JSON-RPC hex ID, CAIP-2 identifier or sl
 
 The shared read-only MCP server checks two independent constraints. No wallet access, signing or calendar changes. Install once for both sites. Use public identifiers only.
 
-> Call release for Base Sepolia with observed chain ID 0x2105, London and Los Angeles, 19 March 2027 UTC, 90 minutes. Then repeat with 0x14a34. What still blocks the release?
+> Call release for Base Sepolia, London and Los Angeles, 19 March 2027 UTC, 09:00-17:00 local. Try (0x2105, 90 min), (0x14a34, 90 min), (0x14a34, 60 min), then (0x2105, 60 min). Report network match, time fit and overall readiness for each.
 
-Expected: the first result flags Base (8453) instead of Base Sepolia (84532) **and** a 30-minute shortfall. After correcting the ID, the shared window is still only 16:00-17:00 UTC. Reducing the duration to 60 minutes makes both checks pass.
+Expected: both fail, only time fails, both pass, then only the network fails. The window stays 16:00-17:00 UTC. A 60-minute call fits exactly, but 0x2105 is Base (8453), not Base Sepolia (84532).
 
 Run the same service checks without an AI account: `node check-services.mjs` (Node.js 22+). This contacts the two public sites with fixed test inputs.
 
