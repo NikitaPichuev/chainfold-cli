@@ -4,6 +4,20 @@ Look up an EVM chain by its decimal ID, JSON-RPC hex ID, CAIP-2 identifier or sl
 
 [Network index](https://chainfold.top/) | [Field guide](https://chainfold.top/data/) | [JSON](https://chainfold.top/networks.json) | [CSV](https://chainfold.top/networks.csv)
 
+## Embed in a website
+
+[Live preview and HTML generator](https://chainfold.top/integrations/) · [Browser extension](https://chainfold.top/integrations/#extension)
+
+Use [embed.mjs](./embed.mjs) in a static site build or a JavaScript application. No packages, credentials or build-time network requests. Example:
+
+```js
+import { embed } from './embed.mjs';
+const html = embed({ network: 'base-sepolia', lang: 'en', theme: 'dark' });
+console.log(html);
+```
+
+Paste the generated iframe into a page that permits frames from `https://chainfold.top`. It loads a hosted tool when viewed. ID comparisons run in the frame. Never paste secrets. Choose `en`, `ru`, `es` or `zh`, and `light` or `dark`. Unrecognized options for these fields and unknown slugs are rejected. The offline toolbar ZIP is a separate manual install, not an app store listing.
+
 ## Test a release in your agent
 
 [Connect Claude Code, Cursor, Codex or ChatGPT](https://chainfold.top/from-chainfold-cli/#install) · [Scheduling tools](https://hourloom.top/from-chainfold-cli/) · [Health checks](https://github.com/NikitaPichuev/chainfold-cli/actions/workflows/services.yml)
